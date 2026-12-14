@@ -1533,7 +1533,7 @@ def build_tryouts() -> str:
         'The original page had an &ldquo;Active 2a-clan Tryouts&rdquo; section, which was empty at '
         'the time of the capture. Want to become a tryout? Contact the clan via '
         '<a href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer">Discord</a> '
-        'or <a href="https://t.me/mohaasnet" target="_blank" rel="noopener noreferrer">Telegram</a>.</div>'
+        'or <a href="https://t.me/+adOdydKo5gtiYWU0" target="_blank" rel="noopener noreferrer">Telegram</a>.</div>'
         '<div class="toolbar toolbar-wrap">'
         '<label class="search-label" for="tryout-search">Search tryouts</label>'
         '<input id="tryout-search" class="search-input" type="search" placeholder="Player or responsible…" autocomplete="off">'
@@ -1692,7 +1692,7 @@ def build_community() -> str:
 
 <h2>Telegram</h2>
 <p>The long-running server chat shared by 2A and KLM.</p>
-<p><a class="btn btn-primary" href="https://t.me/mohaasnet" target="_blank" rel="noopener noreferrer">Open Telegram</a></p>
+<p><a class="btn btn-primary" href="https://t.me/+adOdydKo5gtiYWU0" target="_blank" rel="noopener noreferrer">Open Telegram</a></p>
 
 <h2>Facebook</h2>
 <p>The official 2A page on Facebook, run by the clan since 2010.</p>
@@ -2094,7 +2094,7 @@ BASE = """<!doctype html>
       <p class="utility-note">Medal of Honor: Allied Assault &middot; Spearhead &middot; Breakthrough</p>
       <nav class="utility-nav" aria-label="Community links">
         <a href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
-        <a href="https://t.me/mohaasnet" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://t.me/+adOdydKo5gtiYWU0" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </div>
@@ -2246,7 +2246,7 @@ SIDEBAR = """
     <h2>Community</h2>
     <ul class="side-links">
       <li><a href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer">Discord <span>↗</span></a></li>
-      <li><a href="https://t.me/mohaasnet" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a></li>
+      <li><a href="https://t.me/+adOdydKo5gtiYWU0" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a></li>
       <li><a href="https://www.facebook.com/2Anxious" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a></li>
     </ul>
   </section>
@@ -2368,7 +2368,7 @@ def render_home(news: list[dict], member_count: int) -> str:
       <div class="panel-body">
         <div class="community-grid">
           <a class="community-card" href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer"><span class="community-icon">◈</span><strong>Discord</strong><span>Join the 2A Discord.</span></a>
-          <a class="community-card" href="https://t.me/mohaasnet" target="_blank" rel="noopener noreferrer"><span class="community-icon">➤</span><strong>Telegram</strong><span>The 2A &amp; KLM server chat.</span></a>
+          <a class="community-card" href="https://t.me/+adOdydKo5gtiYWU0" target="_blank" rel="noopener noreferrer"><span class="community-icon">➤</span><strong>Telegram</strong><span>The 2A &amp; KLM server chat.</span></a>
           <a class="community-card" href="https://www.facebook.com/2Anxious" target="_blank" rel="noopener noreferrer"><span class="community-icon">f</span><strong>Facebook</strong><span>2A on Facebook.</span></a>
         </div>
       </div>
@@ -2685,7 +2685,7 @@ def main():
         if key == "join_2a-clan":
             body = append_cta(body, [
                 ("Join the Discord", "https://discord.gg/MBuYmvv5pk", "btn-primary"),
-                ("Open Telegram", "https://t.me/mohaasnet", "btn-ghost"),
+                ("Open Telegram", "https://t.me/+adOdydKo5gtiYWU0", "btn-ghost"),
             ])
         elif key == "paypal":
             body = append_cta(body, [
