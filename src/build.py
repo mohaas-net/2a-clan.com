@@ -2047,6 +2047,26 @@ def build_polls() -> str:
     return "".join(parts)
 
 
+TELEGRAM_URL = "https://t.me/+adOdydKo5gtiYWU0"
+
+
+def render_telegram_redirect() -> str:
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url={TELEGRAM_URL}">
+<link rel="canonical" href="{TELEGRAM_URL}">
+<title>Telegram &middot; 2a-clan</title>
+</head>
+<body>
+<p>The clan chat lives on Telegram. Opening it &mdash; or <a href="{TELEGRAM_URL}">join the 2A Telegram group</a> directly.</p>
+</body>
+</html>
+"""
+
+
 def render_diary_redirect() -> str:
     return """<!doctype html>
 <html lang="en">
@@ -2670,6 +2690,9 @@ def main():
         "polls", build_polls(),
     )
     generated["diary"] = render_diary_redirect()
+
+    # Telegram shortcut: /telegram (and /telegram/) jumps straight to the group.
+    write_file(DOCS / "telegram" / "index.html", render_telegram_redirect())
 
     generic = {
         "clan": (2, ""),
