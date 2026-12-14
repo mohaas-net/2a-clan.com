@@ -1,0 +1,296 @@
+{
+  "_comment": "Tryout and application records recovered from the private clan archive (2007-2019), complementing the rows captured from the original tryouts page. Only public-safe facts: names, dates, decision, responsible member. No reasons are published. Dates are ISO 8601; null means not documented.",
+  "rows": [
+    {
+      "name": "Mr.Noob",
+      "start": "2007-08-06",
+      "end": null,
+      "responsible": "Basel",
+      "status": "unknown"
+    },
+    {
+      "name": "Portuguese Trooper",
+      "start": null,
+      "end": null,
+      "responsible": null,
+      "status": "promoted"
+    },
+    {
+      "name": "Osterhasi",
+      "start": "2007-09-23",
+      "end": null,
+      "responsible": "modder",
+      "status": "unknown"
+    },
+    {
+      "name": "Migoou",
+      "start": "2007-09-23",
+      "end": null,
+      "responsible": "modder",
+      "status": "unknown"
+    },
+    {
+      "name": "Kamikazi",
+      "start": "2008-02-05",
+      "end": "2008-02-05",
+      "responsible": "COBRA_NL",
+      "status": "denied"
+    },
+    {
+      "name": "Twiggy",
+      "start": "2008-04-01",
+      "end": null,
+      "responsible": null,
+      "status": "promoted"
+    },
+    {
+      "name": "Sebastian",
+      "start": "2008-06-29",
+      "end": null,
+      "responsible": null,
+      "status": "promoted"
+    },
+    {
+      "name": "oko_sokolovo",
+      "start": "2010-01-02",
+      "end": "2010-01-29",
+      "responsible": "COBRA_NL",
+      "status": "denied"
+    },
+    {
+      "name": "stratos",
+      "start": "2010-04-15",
+      "end": null,
+      "responsible": "Fcrate",
+      "status": "unknown"
+    },
+    {
+      "name": "Okan_TR",
+      "start": "2010-06-21",
+      "end": "2010-06-21",
+      "responsible": "KeNoBoT",
+      "status": "denied"
+    },
+    {
+      "name": "SphinX",
+      "start": "2010-07-11",
+      "end": "2010-07-13",
+      "responsible": "KeNoBoT",
+      "status": "denied"
+    },
+    {
+      "name": "Paracadutista Man",
+      "start": "2010-08-12",
+      "end": "2010-08-12",
+      "responsible": "KeNoBoT",
+      "status": "denied"
+    },
+    {
+      "name": "chixo",
+      "start": "2010-08-06",
+      "end": "2010-08-14",
+      "responsible": "COBRA_NL",
+      "status": "denied"
+    },
+    {
+      "name": "KimiRaikkonen",
+      "start": "2010-08-27",
+      "end": "2010-09-11",
+      "responsible": "Fcrate",
+      "status": "denied"
+    },
+    {
+      "name": "PuNisheR",
+      "start": "2010-08-28",
+      "end": "2010-09-13",
+      "responsible": "KeNoBoT",
+      "status": "denied"
+    },
+    {
+      "name": "mnoso90",
+      "start": "2010-09-14",
+      "end": "2010-09-18",
+      "responsible": "COBRA_NL",
+      "status": "denied"
+    },
+    {
+      "name": "Luis",
+      "start": "2010-12-30",
+      "end": "2010-12-31",
+      "responsible": "Fcrate",
+      "status": "denied"
+    },
+    {
+      "name": "BlackBlade",
+      "start": "2011-04-09",
+      "end": "2011-04-11",
+      "responsible": "Fcrate",
+      "status": "denied"
+    },
+    {
+      "name": "Die$eL",
+      "start": "2011-06-02",
+      "end": "2011-06-03",
+      "responsible": "Fcrate",
+      "status": "denied"
+    },
+    {
+      "name": "ELSFA7",
+      "start": "2011-06-09",
+      "end": "2011-06-10",
+      "responsible": "PaceMaker",
+      "status": "denied"
+    },
+    {
+      "name": "FIFA",
+      "start": "2013-09-26",
+      "end": null,
+      "responsible": "Assassin",
+      "status": "unknown"
+    },
+    {
+      "name": "Cyrex",
+      "start": "2013-09-03",
+      "end": "2013-09-05",
+      "responsible": "Lethal Justice",
+      "status": "denied"
+    },
+    {
+      "name": "h4nzo",
+      "start": "2014-01-12",
+      "end": null,
+      "responsible": "Lethal Justice",
+      "status": "unknown"
+    },
+    {
+      "name": "K1Lv3n",
+      "start": "2014-06-02",
+      "end": "2014-06-09",
+      "responsible": "Assassin",
+      "status": "denied"
+    },
+    {
+      "name": "OMAR DIGO",
+      "start": null,
+      "end": "2014-06-12",
+      "responsible": "Assassin",
+      "status": "denied"
+    },
+    {
+      "name": "BlackKnight",
+      "start": "2015-01-07",
+      "end": "2015-04-23",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "hady",
+      "start": "2015-06-08",
+      "end": "2015-08-03",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "Ghost",
+      "start": "2015-08-03",
+      "end": "2015-10-07",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "jaguar",
+      "start": "2015-07-14",
+      "end": "2016-03-13",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "Nour Eldeen",
+      "start": "2015-07-31",
+      "end": "2016-03-13",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "Mr.WalkinG DeaD",
+      "start": "2015-07-31",
+      "end": "2016-03-13",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "Harding",
+      "start": "2015-08-30",
+      "end": "2016-03-13",
+      "responsible": "Old Fox",
+      "status": "denied"
+    },
+    {
+      "name": "Healer",
+      "start": "2016-07-05",
+      "end": "2016-07-19",
+      "responsible": "Baaarbi",
+      "status": "denied"
+    },
+    {
+      "name": "Anileos",
+      "start": "2016-08-05",
+      "end": null,
+      "responsible": "Michael",
+      "status": "promoted"
+    },
+    {
+      "name": "BoeLiSSa",
+      "start": "2017-02-13",
+      "end": "2017-02-13",
+      "responsible": "Baaarbi",
+      "status": "denied"
+    },
+    {
+      "name": "BO ELISSA",
+      "start": "2017-05-19",
+      "end": null,
+      "responsible": "Michael",
+      "status": "unknown"
+    },
+    {
+      "name": "LaSt WiLl",
+      "start": "2017-06-15",
+      "end": null,
+      "responsible": "modder",
+      "status": "promoted"
+    },
+    {
+      "name": "Drone",
+      "start": "2017-06-15",
+      "end": null,
+      "responsible": "modder",
+      "status": "unknown"
+    },
+    {
+      "name": "Dennis92NL",
+      "start": "2019-05-27",
+      "end": null,
+      "responsible": "Michael",
+      "status": "unknown"
+    }
+  ],
+  "corrections": [
+    {
+      "match": {
+        "name": "Kampfschwein",
+        "start": "29 January 2011"
+      },
+      "start": "29 January 2012",
+      "responsible": "modder"
+    },
+    {
+      "match": {
+        "name": "Desperado",
+        "start": "29 January 2011"
+      },
+      "start": "29 January 2012",
+      "responsible": "modder"
+    }
+  ]
+}

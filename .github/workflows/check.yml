@@ -1,0 +1,26 @@
+name: Check site build
+
+on:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build the static site
+        run: python3 src/build.py
+
+      - name: Check public wording policy
+        run: |
+          if grep -rilE 'forum|download' docs --exclude-dir=archive; then
+            echo "The public site (outside the deliberately preserved old-website archive) must not mention the old forum or downloads."
+            exit 1
+          fi

@@ -1,0 +1,261 @@
+li {padding: 0;margin:0;}
+body {font: normal 0.86em verdana;}
+#menue ul {
+		width: 156px;
+	
+margin: 0;
+padding: 0;
+list-style: none;
+border-bottom: 1px solid #FFF;
+}
+#menue ul li {
+			position: relative;
+border: 1px solid #FFF;
+border-bottom: 0;
+}
+#menue li ul {
+		top: -1px;
+			position: absolute;
+			left: -9999px;
+			display: none;
+		
+}
+#menue ul li a, 
+#menue ul li strong {
+display: block;		
+text-decoration: none;
+/*color: #000;
+background: #fff;*/
+color: #000; 
+background: #CCC;
+padding: 5px;
+min-width: 130px;
+}
+#menue li.parent>a:after {
+content: "";
+}
+#menue ul li a:hover, #menue ul li a:focus, #menue ul li a:active,
+#menue ul li a.ofocus, #menue li ul li a.ofocus { 
+/*color: #E2144A; background: #f9f9f9;*/
+color: #FFFFFF; background: #333333;
+}
+#menue .navfxenabled li:hover ul { 
+		left: -999px;
+	
+}
+#menue li:hover ul, 
+#menue .navfxenabled li.over ul,
+#menue li ul li:hover ul, 
+#menue .navfxenabled li ul li.over ul
+ { 
+			display: block;
+		left: 154px;	
+}
+#menue li:hover ul ul, 
+#menue .navfxenabled li.over ul ul { 
+			left: -999px;
+}
+#menue ul li.active>a, #menue ul li.activepath>a, 
+#menue li.active a:active, #menue li.activepath a:active,
+#menue li.active a:focus, #menue li.activepath a:focus,
+#menue li.active strong,
+#menue #ofocus {
+/*color: #E2144A; 
+background: #f9f9f9;*/
+color: #000000; 
+background: #CCCCCC;
+}
+#menue li.active a:hover, #menue li.activepath a:hover {
+color: #FFFFFF; 
+background: #333333;
+}
+#menue .active ul a, #menue .activepath ul a {
+/*color: #000; 
+background: #fff;*/
+color: #000; 
+background: #CCC;
+}
+#menue li.active ol, 
+#menue li.activepath ul {
+			display: block;
+}
+#menue a:focus+ul, #menue a:active+ul {
+		left: 154px;
+		
+}
+#menue li ul li a:focus+ul {
+		left: 1248px;
+		
+}
+#menue li ul li a:focus, #menue li ul li a:active {
+			position: absolute;
+		left: 1148px;
+		
+}
+#menue li ul li ul a:focus, #menue li ul li ul a:active {
+			position: absolute;
+		left: 2180px;
+		
+}
+
+#menue li ul li a:hover, #menue  li ul li a:hover,
+#menue li:hover ul li a:focus, #menue  li:hover ul li a:active,
+#menue .navfxenabled li ul li a:focus, #menue .navfxenabled  li ul li a:active
+ {
+			position: static;
+}
+
+p {
+	text-align: justify;
+	margin: 0px 0px 19px 0px;
+	padding: 0px 0;
+	}
+
+.center {
+	text-align: center;
+	margin: 0px 0px 19px 0px;
+	padding: 0px 0;
+	}
+	
+.button {
+	background-color:#aaa; 
+	color:#fff; 
+	width:200px; 
+	border:6px solid #ddd;
+	}
+	
+.select {
+	background-color:#5475AB;
+	color:#FFFFFF;
+	font-weight:bold;
+	width:100px; 
+	border:3px solid #344c74; 
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+body {
+	background-image:url('../multimedia/design/background.jpg');
+}	
+	
+	
+.main a:link {
+	color: #344C74;
+	background:none;
+	text-decoration: none;
+
+	font-family: Arial, Helvetica, sans-serif;
+}
+.main a:visited {
+	color: #344C74;
+	background:none;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.main a:hover {
+	color: #344C74;
+	background:none;
+	text-decoration: none;
+	border-bottom:dotted 1px #344C74;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.main a:active {
+	color: #344C74;
+	background:none;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.Stil1 {
+	color: #FFFFFF;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.main {
+	color:#000000;
+	font-size: 14px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-align: justify;
+}
+div {
+	padding: 0 !important;
+	padding: 0 20px 0 0;
+}
+.partners {
+	color: #FFFFFF;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.partners a:link {
+	margin: 0px 0px 2px 0px;
+	display: block;
+	width: 154px;
+	border: 1px solid #FFF;	
+}
+.partners a:visited {
+	margin: 0px 0px 2px 0px;
+	display: block;
+	width: 154px;
+	border: 1px solid #FFF;
+}
+.partners a:hover {
+	margin: 0px 0px 2px 0px;
+	display: block;
+	width: 154px;
+	border: 1px solid #FF0000;
+}
+.partners a:active {
+	margin: 0px 0px 2px 0px;
+	display: block;
+	width: 154px;
+	border: 1px solid #FFF;
+}
+.Stil1k {
+	color: #FFFFFF;
+	font-size: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.Stil2k {
+	font-size: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.forum {
+	color: #FFFFFF;
+	font-size: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+input type, text {
+	font-size: 10pt;
+}
+.forum a:link {
+	color: #FFFFFF;
+	font-size: 10px;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.forum a:visited {
+	color: #FFFFFF;
+	font-size: 10px;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.forum a:hover {
+	color: #FFFFFF;
+	font-size: 10px;
+	text-decoration: none;
+	border-bottom:dotted 1px #FFFFFF;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.forum a:active {
+	color: #FFFFFF;
+	font-size: 10px;
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
