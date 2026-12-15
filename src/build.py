@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime
 import html
 import json
+import math
 import re
 import shutil
 from html.parser import HTMLParser
@@ -1977,9 +1978,10 @@ def build_activity_block() -> str:
         "the falling message counts say more about where people talked than "
         "about how alive the clan was, and the recorded play hours end in "
         "2021 &mdash; play time is no longer recorded. The homepage total "
-        "adds an estimate for the missing 2007&ndash;2010 years, based on the "
-        "2011&ndash;2017 average. Polls were voted on between 2007 and 2018; "
-        "votes about individual members are not published.</p>"
+        "adds an estimate for the missing 2004&ndash;2010 years, based on the "
+        "2011&ndash;2017 average, and rounds up to the next 100k. Polls were "
+        "voted on between 2007 and 2018; votes about individual members are "
+        "not published.</p>"
     )
 
 
@@ -2319,7 +2321,8 @@ def render_home(news: list[dict], member_count: int) -> str:
         )
 
     # Homepage play-time stat: recorded hours cover 2011-2021.  Estimate the
-    # missing 2007-2010 active years from the 2011-2017 average.
+    # missing 2004-2010 years from the 2011-2017 average, then round the total
+    # up to the next 100k.
     activity = data_file("activity")
     play = {}
     for entry in activity.get("years", []):
@@ -2330,13 +2333,14 @@ def render_home(news: list[dict], member_count: int) -> str:
     avg_active = (sum(play[y] for y in active_years) / len(active_years)
                   if active_years else 0)
     recorded = sum(play.get(y, 0) for y in range(2011, 2022))
-    estimated_play = recorded + avg_active * 4
-    hours_value = f"~{estimated_play / 1000:.0f}k"
+    estimated_play = recorded + avg_active * 7  # 2004-2010
+    rounded_play = math.ceil(estimated_play / 100000) * 100000
+    hours_value = f"~{rounded_play // 1000:.0f}k"
 
     stats = [
         ("2004", "Founded in Switzerland"),
         (str(member_count), "Members on the public roster"),
-        (hours_value, "Hours played since 2007 (est.)"),
+        (hours_value, "Hours played since 2004 (est.)"),
         ("20+", "Years of community"),
     ]
     stat_html = "".join(
