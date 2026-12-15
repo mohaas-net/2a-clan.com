@@ -2219,21 +2219,175 @@ h4,
   color: #111;
 }
 
-/* Home page */
-.welcome-title {
-  color: var(--navy-700);
+/* Home page: split retro-modern hero with a classic 2A Clan window. */
+.welcome-body {
+  padding-top: clamp(1.1rem, 2.4vw, 1.7rem);
+  text-align: left;
+}
+
+.welcome-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+  gap: clamp(1.2rem, 3vw, 2.2rem);
+  align-items: center;
+}
+
+.welcome-main {
+  min-width: 0;
+}
+
+.welcome-kicker {
+  margin: 0 0 0.55rem;
+  color: var(--green-dark);
+  font-family: var(--font-display);
+  font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.welcome-title {
+  margin: 0.1rem 0 0.85rem;
+  color: var(--navy-700);
+  font-size: clamp(2.1rem, 4.8vw, 3.35rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.02;
+  text-transform: uppercase;
   text-shadow: 0 1px 0 #fff, 0 2px 0 rgba(27, 42, 66, 0.12);
 }
 
 .welcome-title span {
   color: var(--navy-800);
-  letter-spacing: 0.18em;
+  letter-spacing: 0.24em;
 }
 
 .welcome-copy {
+  max-width: 640px;
+  margin: 0;
   color: #2f3b4d;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.welcome-copy p {
+  margin: 0.45rem 0;
+}
+
+.welcome-copy p:first-child {
+  margin-top: 0;
+}
+
+.welcome-main .hero-actions {
+  margin-top: 1.1rem;
+}
+
+.welcome-side {
+  min-width: 0;
+}
+
+.retro-window {
+  border: 1px solid #344c74;
+  border-radius: 2px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px #fff, 3px 3px 0 rgba(27, 42, 66, 0.16), 0 8px 16px rgba(9, 20, 38, 0.1);
+  overflow: hidden;
+}
+
+.retro-window-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.35rem 0.45rem 0.35rem 0.65rem;
+  background-color: var(--green);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0) 60%),
+    url("../img/players.jpg");
+  background-repeat: no-repeat, repeat;
+  border-bottom: 1px solid #4b7a4b;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  color: #000;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.retro-window-buttons {
+  display: inline-flex;
+  gap: 0.18rem;
+}
+
+.retro-window-buttons span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  background: linear-gradient(180deg, #f4f4f4, #c9c9c9);
+  border: 1px solid #fff;
+  border-right-color: #7d8795;
+  border-bottom-color: #7d8795;
+  color: #111;
+  font-size: 0.62rem;
+  line-height: 1;
+}
+
+.retro-window-body {
+  padding: 0.95rem 0.95rem 1rem;
+  background: linear-gradient(180deg, #f7f9fc 0%, #e9eef5 100%);
+  text-align: center;
+}
+
+.welcome-mark {
+  display: inline-block;
+  margin: 0 0 0.25rem;
+  padding: 0.18rem 0.55rem;
+  background: linear-gradient(180deg, #f0f0f0 0%, #ccc 100%);
+  border: 1px solid #fff;
+  border-right-color: #7d8795;
+  border-bottom-color: #7d8795;
+  color: #111;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.welcome-mark-caption {
+  margin: 0 0 0.8rem;
+  color: var(--navy-700);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.welcome-side .stat-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 0;
+}
+
+.welcome-side .stat {
+  padding: 0.62rem 0.4rem;
+  background: linear-gradient(180deg, #fff 0%, #e6ebf2 100%);
+  border: 1px solid #9aa7b8;
+  border-top: 3px solid var(--green);
+  box-shadow: inset 0 1px 0 #fff, 1px 1px 0 rgba(27, 42, 66, 0.12);
+}
+
+.welcome-side .stat strong {
+  color: var(--navy-700);
+  font-size: 1.3rem;
+}
+
+.welcome-side .stat span {
+  font-size: 0.66rem;
 }
 
 .stat {
@@ -2538,6 +2692,10 @@ h4,
 
   .masthead-brand {
     max-width: 520px;
+  }
+
+  .welcome-hero {
+    grid-template-columns: 1fr;
   }
 }
 

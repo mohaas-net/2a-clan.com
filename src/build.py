@@ -2347,24 +2347,41 @@ def render_home(news: list[dict], member_count: int) -> str:
     main = f"""
 <main id="main">
   <div class="wrap home-wrap">
-    <section class="panel">
+    <section class="panel welcome-panel">
       <div class="panel-bar panel-bar-center">Welcome</div>
       <div class="panel-body welcome-body">
-        <h1 class="welcome-title">Too Anxious? <span>2a-clan</span></h1>
-        <div class="welcome-copy">
-          <p>Welcome to the official homepage of 2a-clan, one of the best-known clans in MoH:AA!</p>
-          <p>={{2A?}}= may be a mathematically useless sign, but it stands for
-          <strong>Too Anxious?</strong> — and for the relentless fighting spirit of this clan.</p>
-          <p>2a-clan was founded in 2004 and is active in two games:
-          <strong>Spearhead</strong> and <strong>Breakthrough</strong>.</p>
-          <p>Here you will find everything about the clan and our partner
-          servers. Enjoy your stay — and have fun on our homepage!</p>
+        <div class="welcome-hero">
+          <div class="welcome-main">
+            <p class="welcome-kicker">Since 2004 &middot; Switzerland</p>
+            <h1 class="welcome-title">Too Anxious? <span>2a-clan</span></h1>
+            <div class="welcome-copy">
+              <p>Welcome to the official homepage of 2a-clan, one of the best-known clans in MoH:AA!</p>
+              <p><strong>={{2A?}}=</strong> may be a mathematically useless sign, but it stands for
+              <strong>Too Anxious?</strong> — and for the relentless fighting spirit of this clan.</p>
+              <p>2a-clan was founded in 2004 and is active in two games:
+              <strong>Spearhead</strong> and <strong>Breakthrough</strong>.</p>
+              <p>Here you will find everything about the clan and our partner
+              servers. Enjoy your stay — and have fun on our homepage!</p>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="join_2a-clan.html">Join 2a-clan</a>
+              <a class="btn btn-ghost" href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer">Join the Discord</a>
+            </div>
+          </div>
+          <aside class="welcome-side" aria-label="2a-clan at a glance">
+            <div class="retro-window">
+              <div class="retro-window-bar">
+                <span class="retro-window-title">2A Clan</span>
+                <span class="retro-window-buttons" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+              </div>
+              <div class="retro-window-body">
+                <div class="welcome-mark" aria-hidden="true">={{2A?}}=</div>
+                <p class="welcome-mark-caption">Too Anxious?</p>
+                <div class="stat-grid">{stat_html}</div>
+              </div>
+            </div>
+          </aside>
         </div>
-        <div class="hero-actions hero-actions-center">
-          <a class="btn btn-primary" href="join_2a-clan.html">Join 2a-clan</a>
-          <a class="btn btn-ghost" href="https://discord.gg/MBuYmvv5pk" target="_blank" rel="noopener noreferrer">Join the Discord</a>
-        </div>
-        <div class="stat-grid">{stat_html}</div>
       </div>
     </section>
 
