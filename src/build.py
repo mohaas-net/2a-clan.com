@@ -2354,7 +2354,7 @@ def render_home(news: list[dict], member_count: int) -> str:
           <div class="welcome-main">
             <p class="welcome-kicker">Medal of Honor: Allied Assault &middot; Spearhead &middot; Breakthrough</p>
             <h1 class="welcome-title">Too Anxious? <span>2a-clan</span></h1>
-            <p class="welcome-subtitle">Switzerland &middot; Since 2004</p>
+            <p class="welcome-subtitle">Founded in Switzerland &middot; Since 2004</p>
             <div class="welcome-copy">
               <p>Welcome to the official homepage of 2a-clan, one of the best-known clans in MoH:AA!</p>
               <p><strong>={{2A?}}=</strong> may be a mathematically useless sign, but it stands for
