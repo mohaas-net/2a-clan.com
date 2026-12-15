@@ -1977,11 +1977,12 @@ def build_activity_block() -> str:
         "moved off the website into the Telegram groups, and later Discord: "
         "the falling message counts say more about where people talked than "
         "about how alive the clan was, and the recorded play hours end in "
-        "2021 &mdash; play time is no longer recorded. The homepage total "
-        "adds an estimate for the missing 2004&ndash;2010 years, based on the "
-        "2011&ndash;2017 average, and rounds up to the next 100k. Polls were "
-        "voted on between 2007 and 2018; votes about individual members are "
-        "not published.</p>"
+        "2021 &mdash; play time is no longer recorded. The homepage total is "
+        "the combined play time of all players on the 2a servers since 2004: "
+        "it adds an estimate for the missing 2004&ndash;2010 years, based on "
+        "the 2011&ndash;2017 average, and rounds up to the next 100k. Polls "
+        "were voted on between 2007 and 2018; votes about individual members "
+        "are not published.</p>"
     )
 
 
@@ -2340,7 +2341,7 @@ def render_home(news: list[dict], member_count: int) -> str:
     stats = [
         ("2004", "Founded in Switzerland"),
         (str(member_count), "Members on the public roster"),
-        (hours_value, "Hours played since 2004 (est.)"),
+        (hours_value, "Combined hours of all players on our servers since 2004 (est.)"),
         ("20+", "Years of community"),
     ]
     stat_html = "".join(
