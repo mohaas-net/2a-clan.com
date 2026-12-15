@@ -236,7 +236,7 @@ PAGE = {
         "History", "The clan",
         "Two decades of Spearhead, Breakthrough, Countdown and friendship.",
         "The history of 2a-clan, from a school LAN in "
-        "Münchenstein in 2003 to the European community it became.",
+        "Switzerland in 2003 to the European community it became.",
     ),
     "polls": (
         "Polls", "The clan",
@@ -1593,13 +1593,13 @@ def build_imprint() -> str:
   </section>
   <section class="info-card">
     <h2>Origin</h2>
-    <p>Founded in Münchenstein, Switzerland, in 2004.</p>
+    <p>Founded in Switzerland in 2004.</p>
     <p class="fineprint">The clan's home is in Switzerland.</p>
   </section>
 </div>
 
 <h2>General information</h2>
-<p>2a-clan was founded in Münchenstein, Switzerland, in 2004. If you have any
+<p>2a-clan was founded in Switzerland in 2004. If you have any
 questions, please contact us by e-mail.</p>
 
 <h2>Disclaimer</h2>
@@ -2318,7 +2318,7 @@ def render_home(news: list[dict], member_count: int) -> str:
         )
 
     stats = [
-        ("2004", "Founded in Münchenstein"),
+        ("2004", "Founded in Switzerland"),
         (str(member_count), "Members on the public roster"),
         ("2", "Games: Spearhead & Breakthrough"),
         ("20+", "Years of community"),
