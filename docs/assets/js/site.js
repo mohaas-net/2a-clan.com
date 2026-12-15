@@ -340,8 +340,8 @@
       img.height = 165;
       img.loading = "lazy";
       var candidates = [];
+      if (data.mapname) candidates.push("https://master.333networks.com/map/mohaa/" + data.mapname + ".jpg");
       if (data.debug_map_path) candidates.push("https://master.333networks.com" + data.debug_map_path);
-      if (data.mapurl) candidates.push("https://master.333networks.com" + data.mapurl);
       var attempt = 0;
       img.addEventListener("error", function () {
         attempt += 1;
