@@ -213,4 +213,98 @@
 
     show(0);
   }
+
+  /* Live server status via 333networks ------------------------------------ */
+  /* The server bar ships with static fallback text; this refines it with
+     live data from the 333networks master server (gamename "mohaas").
+     One request per visitor per TTL: the API updates every 7.5 minutes and
+     bans flooding, so results are cached in sessionStorage. */
+  var SERVER_QUERY_URL = "https://master.333networks.com/json/mohaas/49.12.235.211:12203";
+  var SERVER_CACHE_KEY = "2a-server-status";
+  var SERVER_CACHE_TTL = 5 * 60 * 1000;
+
+  var serverBar = document.querySelector(".server-bar");
+  var serverOnline = document.querySelector(".server-online");
+  var serverOnlineText = document.querySelector(".server-online-text");
+  var serverName = document.querySelector(".server-name");
+  var serverMeta = document.querySelector(".server-meta");
+
+  if (serverBar && serverOnline && serverOnlineText) {
+    var applyServerStatus = function (data) {
+      // {error:1} means the master server no longer knows us.
+      if (!data || data.error) {
+        serverBar.classList.add("is-offline");
+        serverOnlineText.textContent = "Offline";
+        return;
+      }
+
+      // The API refreshes every 7.5 minutes; older than 30 means stale.
+      var now = Date.now() / 1000;
+      if (!data.dt_updated || now - data.dt_updated > 30 * 60) {
+        serverBar.classList.add("is-offline");
+        serverOnlineText.textContent = "Offline";
+        return;
+      }
+
+      if (typeof data.numplayers === "number" && data.maxplayers) {
+        serverOnlineText.textContent = data.numplayers + "/" + data.maxplayers + " online";
+        serverOnline.setAttribute(
+          "aria-label",
+          data.numplayers + " of " + data.maxplayers + " players online"
+        );
+      }
+
+      // The server name is changed by the admins regularly; show the live one.
+      if (serverName && data.hostname) {
+        var full = String(data.hostname);
+        serverName.textContent = full.split("|")[0].trim();
+        serverName.title = full;
+      }
+
+      if (serverMeta && data.mapname) {
+        serverMeta.textContent += " \u00b7 " + data.mapname;
+      }
+
+      // Required attribution: data obtained from 333networks.
+      var live = serverBar.querySelector(".server-live");
+      if (live && !serverBar.querySelector(".server-source")) {
+        var source = document.createElement("span");
+        source.className = "server-source";
+        source.textContent = "via ";
+        var link = document.createElement("a");
+        link.href = "https://333networks.com/";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "333networks";
+        source.appendChild(link);
+        live.parentNode.insertBefore(source, live);
+      }
+    };
+
+    var cachedStatus = null;
+    try {
+      cachedStatus = JSON.parse(sessionStorage.getItem(SERVER_CACHE_KEY) || "null");
+    } catch (err) {
+      cachedStatus = null;
+    }
+
+    if (cachedStatus && cachedStatus.t && cachedStatus.data &&
+        Date.now() - cachedStatus.t < SERVER_CACHE_TTL) {
+      applyServerStatus(cachedStatus.data);
+    } else {
+      fetch(SERVER_QUERY_URL, { cache: "no-store" })
+        .then(function (res) {
+          return res.ok ? res.json() : Promise.reject(new Error("http " + res.status));
+        })
+        .then(function (data) {
+          if (data && !data.error) {
+            try {
+              sessionStorage.setItem(SERVER_CACHE_KEY, JSON.stringify({ t: Date.now(), data: data }));
+            } catch (err) { /* storage full or blocked: fine, refetch next page */ }
+          }
+          applyServerStatus(data);
+        })
+        .catch(function () { /* keep the static fallback text */ });
+    }
+  }
 })();

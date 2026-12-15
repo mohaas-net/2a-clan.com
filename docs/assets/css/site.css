@@ -207,6 +207,31 @@ h4 {
   color: #bff3d3;
 }
 
+.server-bar.is-offline .server-online-dot {
+  background: #e08a8a;
+  box-shadow: 0 0 0 4px rgba(224, 138, 138, 0.12), 0 0 10px rgba(224, 138, 138, 0.5);
+  animation: none;
+}
+
+.server-bar.is-offline .server-online,
+.server-bar.is-offline .server-online-text {
+  color: #f0c9c9;
+}
+
+.server-source {
+  color: #7e92b3;
+  font-size: 0.66rem;
+}
+
+.server-source a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.server-source a:hover {
+  color: #d8f5e2;
+}
+
 @keyframes server-pulse {
   0%, 100% {
     box-shadow: 0 0 0 4px rgba(104, 227, 154, 0.12), 0 0 10px rgba(104, 227, 154, 0.6);
@@ -2826,7 +2851,8 @@ h4,
   }
 
   .server-name,
-  .server-meta {
+  .server-meta,
+  .server-source {
     display: none;
   }
 
