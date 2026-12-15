@@ -1976,9 +1976,10 @@ def build_activity_block() -> str:
         "moved off the website into the Telegram groups, and later Discord: "
         "the falling message counts say more about where people talked than "
         "about how alive the clan was, and the recorded play hours end in "
-        "2021 &mdash; play time is no longer recorded. Polls were voted on "
-        "between 2007 and 2018; votes about individual members are not "
-        "published.</p>"
+        "2021 &mdash; play time is no longer recorded. The homepage total "
+        "adds an estimate for the missing 2007&ndash;2010 years, based on the "
+        "2011&ndash;2017 average. Polls were voted on between 2007 and 2018; "
+        "votes about individual members are not published.</p>"
     )
 
 
@@ -2317,10 +2318,25 @@ def render_home(news: list[dict], member_count: int) -> str:
             f'</div></div></article>'
         )
 
+    # Homepage play-time stat: recorded hours cover 2011-2021.  Estimate the
+    # missing 2007-2010 active years from the 2011-2017 average.
+    activity = data_file("activity")
+    play = {}
+    for entry in activity.get("years", []):
+        year = entry.get("year")
+        if year is not None:
+            play[year] = entry.get("tool_hours") or entry.get("server_hours") or 0
+    active_years = [y for y in range(2011, 2018) if y in play]
+    avg_active = (sum(play[y] for y in active_years) / len(active_years)
+                  if active_years else 0)
+    recorded = sum(play.get(y, 0) for y in range(2011, 2022))
+    estimated_play = recorded + avg_active * 4
+    hours_value = f"~{estimated_play / 1000:.0f}k"
+
     stats = [
         ("2004", "Founded in Switzerland"),
         (str(member_count), "Members on the public roster"),
-        ("2", "Games: Spearhead & Breakthrough"),
+        (hours_value, "Hours played since 2007 (est.)"),
         ("20+", "Years of community"),
     ]
     stat_html = "".join(
