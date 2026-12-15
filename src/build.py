@@ -2347,24 +2347,18 @@ def render_home(news: list[dict], member_count: int) -> str:
     main = f"""
 <main id="main">
   <div class="wrap home-wrap">
-    <section class="panel welcome-panel">
-      <div class="panel-bar panel-bar-center">2A Clan</div>
+    <section class="panel">
+      <div class="panel-bar panel-bar-center">Welcome</div>
       <div class="panel-body welcome-body">
-        <h1 class="welcome-title">Welcome</h1>
-        <p class="welcome-tagline">
-          <span class="tag-mark">={{2A?}}=</span>
-          <span>Too Anxious?</span>
-          <span class="tag-dot" aria-hidden="true">·</span>
-          <span>Est. 2004</span>
-        </p>
+        <h1 class="welcome-title">Too Anxious? <span>2a-clan</span></h1>
         <div class="welcome-copy">
           <p>Welcome to the official homepage of 2a-clan, one of the best-known clans in MoH:AA!</p>
-          <p><strong>={{2A?}}=</strong> may be a mathematically useless sign, but it stands for
+          <p>={{2A?}}= may be a mathematically useless sign, but it stands for
           <strong>Too Anxious?</strong> — and for the relentless fighting spirit of this clan.</p>
           <p>2a-clan was founded in 2004 and is active in two games:
           <strong>Spearhead</strong> and <strong>Breakthrough</strong>.</p>
-          <p>Here you will find everything about the clan and our partner servers.
-          Enjoy your stay — and have fun on our homepage!</p>
+          <p>Here you will find everything about the clan and our partner
+          servers. Enjoy your stay — and have fun on our homepage!</p>
         </div>
         <div class="hero-actions hero-actions-center">
           <a class="btn btn-primary" href="join_2a-clan.html">Join 2a-clan</a>
