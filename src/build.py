@@ -2370,16 +2370,12 @@ def render_home(news: list[dict], member_count: int) -> str:
             </div>
           </div>
           <aside class="welcome-side" aria-label="2a-clan at a glance">
-            <div class="retro-window">
-              <div class="retro-window-bar">
-                <span class="retro-window-title">★ 2A Clan ★</span>
-                <span class="retro-window-buttons" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
-              </div>
-              <div class="retro-window-body">
-                <div class="welcome-mark" aria-hidden="true">={{2A?}}=</div>
-                <p class="welcome-mark-caption">Too Anxious?</p>
-                <div class="stat-grid">{stat_html}</div>
-              </div>
+            <div class="field-dossier">
+              <div class="dossier-head"><span aria-hidden="true">★</span><span>2A Clan</span><span aria-hidden="true">★</span></div>
+              <div class="welcome-mark" aria-hidden="true">={{2A?}}=</div>
+              <p class="welcome-mark-caption">Too Anxious?</p>
+              <div class="dossier-rule" aria-hidden="true"></div>
+              <div class="stat-grid">{stat_html}</div>
             </div>
           </aside>
         </div>
