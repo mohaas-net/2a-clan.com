@@ -1980,9 +1980,9 @@ def build_activity_block() -> str:
         "2021 &mdash; play time is no longer recorded. The homepage total is "
         "the combined play time of all players on the 2a servers since 2004: "
         "it adds an estimate for the missing 2004&ndash;2010 years, based on "
-        "the 2011&ndash;2017 average, and rounds up to the next 100k. Polls "
-        "were voted on between 2007 and 2018; votes about individual members "
-        "are not published.</p>"
+        "the recorded 2011&ndash;2021 average, and rounds to the nearest "
+        "100k. Polls were voted on between 2007 and 2018; votes about "
+        "individual members are not published.</p>"
     )
 
 
@@ -2322,20 +2322,19 @@ def render_home(news: list[dict], member_count: int) -> str:
         )
 
     # Homepage play-time stat: recorded hours cover 2011-2021.  Estimate the
-    # missing 2004-2010 years from the 2011-2017 average, then round the total
-    # up to the next 100k.
+    # missing 2004-2010 years from the recorded 2011-2021 average, then round
+    # the total to the nearest 100k.
     activity = data_file("activity")
     play = {}
     for entry in activity.get("years", []):
         year = entry.get("year")
         if year is not None:
             play[year] = entry.get("tool_hours") or entry.get("server_hours") or 0
-    active_years = [y for y in range(2011, 2018) if y in play]
-    avg_active = (sum(play[y] for y in active_years) / len(active_years)
-                  if active_years else 0)
-    recorded = sum(play.get(y, 0) for y in range(2011, 2022))
-    estimated_play = recorded + avg_active * 7  # 2004-2010
-    rounded_play = math.ceil(estimated_play / 100000) * 100000
+    recorded_years = [y for y in range(2011, 2022) if y in play]
+    recorded = sum(play[y] for y in recorded_years)
+    avg_recorded = recorded / len(recorded_years) if recorded_years else 0
+    estimated_play = recorded + avg_recorded * 7  # 2004-2010
+    rounded_play = round(estimated_play / 100000) * 100000
     hours_value = f"~{rounded_play // 1000:.0f}k"
 
     stats = [
