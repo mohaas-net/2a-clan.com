@@ -285,8 +285,11 @@ h4 {
   border-radius: 999px;
   background: rgba(156, 207, 156, 0.1);
   color: #d8f5e2;
+  font: inherit;
+  font-size: 0.72rem;
   font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
 }
 
@@ -295,6 +298,117 @@ h4 {
   border-color: rgba(156, 207, 156, 0.75);
   box-shadow: 0 0 14px rgba(104, 227, 154, 0.18);
   color: #fff;
+}
+
+.server-live-caret {
+  display: inline-block;
+  transition: transform 0.18s ease;
+}
+
+.server-live[aria-expanded="true"] .server-live-caret {
+  transform: rotate(180deg);
+}
+
+/* Expandable panel with the live details from 333networks. */
+.server-panel {
+  border-top: 1px solid rgba(156, 207, 156, 0.22);
+  background: linear-gradient(180deg, rgba(15, 24, 41, 0.55), rgba(15, 24, 41, 0.8));
+}
+
+.server-panel-body {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  gap: 1.1rem;
+  padding: 0.85rem 0 1rem;
+}
+
+.server-map {
+  margin: 0;
+}
+
+.server-map img {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(156, 207, 156, 0.35);
+  border-radius: 6px;
+  background: #0d1524;
+}
+
+.server-map figcaption,
+.server-panel-note {
+  margin-top: 0.35rem;
+  color: #a9b8d0;
+  font-size: 0.72rem;
+}
+
+.server-panel-title {
+  margin: 0 0 0.3rem;
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.server-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.9rem;
+  margin: 0 0 0.6rem;
+  color: #a9b8d0;
+  font-size: 0.74rem;
+}
+
+.server-facts strong {
+  color: #d8f5e2;
+  font-weight: 700;
+}
+
+.server-players {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.74rem;
+}
+
+.server-players th,
+.server-players td {
+  padding: 0.22rem 0.5rem;
+  border-bottom: 1px solid rgba(156, 207, 156, 0.14);
+  text-align: left;
+}
+
+.server-players th {
+  color: #8fa3c0;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.server-players td.server-player-name {
+  color: #e6ebf3;
+  overflow-wrap: anywhere;
+}
+
+.server-players td.server-player-num {
+  color: #a9b8d0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.server-panel-foot {
+  grid-column: 1 / -1;
+  color: #7e92b3;
+  font-size: 0.68rem;
+}
+
+.server-panel-foot a {
+  color: var(--green-light);
+}
+
+.server-panel-empty {
+  grid-column: 1 / -1;
+  color: #a9b8d0;
+  font-size: 0.78rem;
 }
 
 .masthead {
@@ -2859,6 +2973,14 @@ h4,
   .server-bar-inner {
     gap: 0.45rem;
     padding: 0.35rem 0;
+  }
+
+  .server-panel-body {
+    grid-template-columns: 1fr;
+  }
+
+  .server-map {
+    max-width: 260px;
   }
 
   .server-live {

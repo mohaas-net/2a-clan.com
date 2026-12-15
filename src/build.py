@@ -2133,7 +2133,11 @@ BASE = """<!doctype html>
       <span class="server-address" title="49.12.235.211:12203">cd.mohaas.net:12203</span>
       <span class="server-meta">Spearhead &middot; Countdown</span>
       <span class="server-shared">with <a href="http://klm-clan.com/" target="_blank" rel="noopener noreferrer">KLM</a></span>
-      <a class="server-live" href="https://www.gametracker.com/server_info/49.12.235.211:12203/" target="_blank" rel="noopener noreferrer">Live status <span aria-hidden="true">↗</span></a>
+      <button class="server-live" type="button" aria-expanded="false" aria-controls="server-panel">Live status <span class="server-live-caret" aria-hidden="true">&#9662;</span></button>
+    </div>
+    <div class="server-panel" id="server-panel" hidden>
+      <div class="wrap server-panel-body" id="server-panel-body"></div>
+    </div>
     </div>
   </div>
   <div class="masthead">
