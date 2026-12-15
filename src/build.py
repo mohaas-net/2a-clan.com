@@ -2352,7 +2352,7 @@ def render_home(news: list[dict], member_count: int) -> str:
       <div class="panel-body welcome-body">
         <div class="welcome-hero">
           <div class="welcome-main">
-            <p class="welcome-kicker"><span aria-hidden="true">★</span> Medal of Honor: Allied Assault <span aria-hidden="true">★</span></p>
+            <p class="welcome-kicker">Medal of Honor: Allied Assault</p>
             <h1 class="welcome-title">Too Anxious? <span>2a-clan</span></h1>
             <p class="welcome-subtitle">Spearhead &middot; Breakthrough &middot; Since 2004</p>
             <div class="welcome-copy">
@@ -2371,11 +2371,12 @@ def render_home(news: list[dict], member_count: int) -> str:
           </div>
           <aside class="welcome-side" aria-label="2a-clan at a glance">
             <div class="field-dossier">
-              <div class="dossier-head"><span aria-hidden="true">★</span><span>2A Clan</span><span aria-hidden="true">★</span></div>
+              <div class="dossier-head">2A Clan</div>
               <div class="welcome-mark" aria-hidden="true">={{2A?}}=</div>
               <p class="welcome-mark-caption">Too Anxious?</p>
               <div class="dossier-rule" aria-hidden="true"></div>
               <div class="stat-grid">{stat_html}</div>
+              <p class="dossier-foot">Est. 2004 &middot; Switzerland</p>
             </div>
           </aside>
         </div>
